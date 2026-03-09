@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>VTU Examination Results</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background:#e6e6e6;
+margin:0;
+text-align:center;
+}
+
+/* Top Header (Bigger Now) */
+.header{
+background:#6f6f6f;
+color:white;
+padding:30px;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.header img{
+height:100px;
+}
+
+/* Orange title */
+.title{
+background:#e6b090;
+padding:15px;
+font-size:20px;
+font-weight:bold;
+}
+
+/* Main result card */
+.container{
+width:520px;
+background:white;
+margin:40px auto;
+border-radius:6px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Green exam box */
+.exam{
+background:#8cc79c;
+padding:15px;
+font-weight:bold;
+}
+
+/* Form section */
+.form{
+padding:25px;
+}
+
+input{
+width:80%;
+padding:12px;
+margin:10px;
+border:1px solid #ccc;
+border-radius:4px;
+font-size:15px;
+}
+
+.buttons{
+margin-top:10px;
+}
+
+button{
+padding:10px 25px;
+border:none;
+border-radius:4px;
+font-size:16px;
+cursor:pointer;
+margin:10px;
+}
+
+.submit{
+background:#6fb07c;
+color:white;
+}
+
+.cancel{
+background:#e47c7c;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+<img src="vtu_result_logo.png">
+</div>
+
+<div class="title">
+ವಿ.ತಾ.ವಿ ಸಾಮಯಿಕ ಫಲಿತಾಂಶ
+</div>
+
+<div class="title">
+VTU PROVISIONAL RESULT
+</div>
+
+<div class="container">
+
+<div class="exam">
+ಡಿಸೆಂಬರ್-೨೦೨೫ / ಜನವರಿ-೨೦೨೬ ಪರೀಕ್ಷೆಯ ಫಲಿತಾಂಶ  
+DECEMBER-2025 / JANUARY-2026 EXAMINATION RESULTS
+</div>
+
+<div class="form">
+
+<input type="text" placeholder="Enter USN"><br>
+<input type="text" placeholder="Enter Branch"><br>
+
+<div class="buttons">
+
+<button class="submit" onclick="openImage()">
+ಸಲ್ಲಿಸಿ/Submit
+</button>
+
+<button class="cancel" onclick="location.reload()">
+ರದ್ದುಪಡಿಸಿ/Cancel
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function openImage(){
+
+var newWindow = window.open("");
+
+newWindow.document.write("<html><head><title>Result</title></head><body style='margin:0;text-align:center;background:#000;'>");
+newWindow.document.write("<img src='https://i.postimg.cc/NfTq4dQZ/1000152425.jpg' style='max-width:100%;height:auto;'>");
+newWindow.document.write("</body></html>");
+
+}
+
+</script>
+
+</body>
+</html>
